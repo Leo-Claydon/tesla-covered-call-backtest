@@ -99,7 +99,7 @@ print("Buy-and-hold volatility:", buy_hold_volatility)
 #data["rolling_volatility"]= (data["daily return"].rolling(window=90).std()*(252**0.5))
 print(data[["Close", "rolling_volatility"]].head(100))
 
-#phase 7 (Adjustables trike distance)
+#phase 7 (Adjustable strike distance)
 def run_covered_call_strategy(otm_percentage):
     strikes = []
     for date in roll_dates:
